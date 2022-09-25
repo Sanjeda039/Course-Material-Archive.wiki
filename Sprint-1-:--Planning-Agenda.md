@@ -1,1 +1,1 @@
-gjuj
+**Date/Location:**14-September, 2022 on Zoom
