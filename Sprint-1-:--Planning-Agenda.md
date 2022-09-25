@@ -10,10 +10,10 @@
 
 ***
 
-* decision about the programming language that the team will use in the project.
+* Decision about the programming language that the team will use in the project.
 * Decisions about the frameworks that the team will use in the project. 
-* decisions about the confirming initial objectives.
-* decisions about assigning the roles to the team members.
+* Decisions about the confirming initial objectives.
+* Decisions about assigning the roles to the team members.
 
 ***
 
