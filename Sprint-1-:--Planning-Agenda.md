@@ -7,3 +7,7 @@
 * Everyone should be able to use git, github wiki's, Trello, Slack.
 
 **Decisions Needed:**
+
+***
+
+> decision about the programming
