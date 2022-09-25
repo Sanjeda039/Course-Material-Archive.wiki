@@ -1,4 +1,4 @@
-**Date/Location:**14-September, 2022 on Zoom
+**Date/Location: **14-September, 2022 on Zoom
 
 **Information Updates/Reminders:**
 ***
