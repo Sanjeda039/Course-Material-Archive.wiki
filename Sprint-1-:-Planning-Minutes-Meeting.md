@@ -11,9 +11,12 @@
 * Finding initial objectives 
 * Decide on project backlog 
 
-**Actions **
+**Actions** 
 
 ***
 * Create Trello Board
 * Create Github repository  
 * Create Slack account
+
+![image](https://user-images.githubusercontent.com/109891037/192165878-58a83e41-961e-4bdc-a754-0dc547ced712.png)
+
