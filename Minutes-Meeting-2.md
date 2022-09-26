@@ -20,10 +20,10 @@
  * Discuss 5 features for sprint 1
 
          1. Create login & Register page
-         2. Create  Course Lecture materials page
-         3. Create booklist page
-         4. Create Notes page
-         5. Create Question page        
+         2. Create  Course materials drive folder for student, admin and teacher
+         3. Create book drive folder for student, teacher and admin
+         4. Create Notes folder for student, teacher and admin
+         5. Create Question folder for student, teacher and admin       
                  
 * Discussions on appropriate rules & responsibilities 
 
