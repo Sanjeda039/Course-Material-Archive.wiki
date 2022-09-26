@@ -12,6 +12,7 @@
 
 * Decide the sprint backlog. 
 * Decide project parts for individual members 
+* Decide sprint roles(scrum master & product owner)
 
 **Actions**
 
