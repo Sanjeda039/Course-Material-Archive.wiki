@@ -18,6 +18,7 @@
 
 ***
  * Discuss 5 features for sprint 1
+
          1. Create a student,teacher & admin homepage 
          2. Create  Course materials html page for student, admin and teacher
          3. Create book html page for student, teacher and admin
