@@ -16,10 +16,10 @@
 **Actions**
  
 ***
- 1. Document project details in GitHub wiki pages
-1. Coding Standards identification
-1. Testing the whole project 
+1. Document project details in GitHub wiki pages
+2. Coding Standards identification 
+3. Testing the whole project 
 
 
+![image](https://user-images.githubusercontent.com/109533731/192199008-951027c3-7964-47ef-96d7-3b2224cafb4d.png)
 
-![Screenshot (42)](https://user-images.githubusercontent.com/114303950/192184675-394630f6-331a-4dfc-a018-2bc6125ccc8e.png)
