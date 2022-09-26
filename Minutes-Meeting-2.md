@@ -25,6 +25,7 @@
          4. Create Notes folder for student, teacher and admin
          5. Create Question folder for student, teacher and admin       
                  
-* Discussions on appropriate rules & responsibilities 
+* Discussions on appropriate rules & responsibilities
+ 
+![image](https://user-images.githubusercontent.com/109533731/192183898-34ddf796-f29e-482b-aee5-cf2095a799ff.png)
 
-![image](https://user-images.githubusercontent.com/109891037/192168020-50f91ad0-47ff-47c3-b4e6-7823a7f49d32.png)
