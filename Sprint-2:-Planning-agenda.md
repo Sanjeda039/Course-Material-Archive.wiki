@@ -19,5 +19,5 @@
 * The functionalities the team will work on the sprint need to be discussed in details to work at a good pace.
 * Need a trello board created for sprint 2 where actions & other details will be posted there.
 * Github wiki
-  (link) 
+  (https://github.com/Sanjeda039/Course-Material-Archive/wiki) 
 * Go to trello   
