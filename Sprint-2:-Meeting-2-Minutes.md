@@ -1,8 +1,8 @@
-> **Date/Location:** 30-09-2022, ZOOM
+> **Date/Location:** 07-10-2022, ZOOM
  
 > **Attendees:** Sanjeda Nasrin(SN),Zakia Rifa(ZR),Farhana Ireen(FI),Arindita Oyshi(AO) ,Nusrat Rimi(NR) 
 
-> **Start Time:** [8:00 pm]
+> **Start Time:** [9:00 pm]
  
 > **End Time:** [10:00 pm]
 
@@ -10,15 +10,12 @@
 
 ***
 
-* Finding initial objectives.
-* Decide the sprint-2 backlog. 
-* Decide project parts for individual members 
-* Decide sprint-2 roles(scrum master & product owner)
+* Observed the updates of individual members works 
 
 **Actions**
 
 ***
- * Discuss 5 features for sprint 2
+ * Observed 5 features for sprint 2
 
          1. Create privacy, delete material, view profile & material upload features  
          2. Create Archived Course materials & Lab drive folder for student, admin and teacher
