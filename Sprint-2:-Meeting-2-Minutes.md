@@ -17,7 +17,7 @@
 ***
  * Observed 5 features for sprint 2
 
-         1. Create privacy, delete material, view profile & material upload features  
+         1. Create privacy, view profile & material upload features  
          2. Create Archived Course materials & Lab drive folder for student, admin and teacher
          3. Create Archived book drive folder for student, teacher and admin
          4. Create Archived Notes drive folder for student, teacher and admin
