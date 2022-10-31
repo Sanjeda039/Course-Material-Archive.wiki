@@ -1,4 +1,4 @@
-> **Date/Location:** 29-10-2022, ZOOM
+> **Date/Location:** 19-10-2022, ZOOM
  
 > **Attendees:** Sanjeda Nasrin(SN),Zakia Rifa(ZR),Farhana Ireen(FI),Arindita Oyshi(AO) ,Nusrat Rimi(NR) 
 
